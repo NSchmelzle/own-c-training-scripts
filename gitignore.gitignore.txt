@@ -1,0 +1,17 @@
+@"
+# Build-Ordner
+bin/
+obj/
+# VS / Rider / Code
+.vs/
+.vscode/
+*.user
+*.suo
+# Artefakte
+*.exe
+*.dll
+*.pdb
+# OS
+Thumbs.db
+desktop.ini
+"@ | Out-File -Encoding UTF8 .gitignore

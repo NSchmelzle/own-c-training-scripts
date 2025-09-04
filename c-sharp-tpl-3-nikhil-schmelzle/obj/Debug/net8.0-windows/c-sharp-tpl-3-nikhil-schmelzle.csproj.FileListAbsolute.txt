@@ -1,0 +1,14 @@
+C:\Users\nikhi\cshap_uebungen\c-sharp-tpl-3-nikhil-schmelzle\obj\Debug\net8.0-windows\c-sharp-tpl-3-nikhil-schmelzle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nikhi\cshap_uebungen\c-sharp-tpl-3-nikhil-schmelzle\obj\Debug\net8.0-windows\c-sharp-tpl-3-nikhil-schmelzle.AssemblyInfoInputs.cache
+C:\Users\nikhi\cshap_uebungen\c-sharp-tpl-3-nikhil-schmelzle\obj\Debug\net8.0-windows\c-sharp-tpl-3-nikhil-schmelzle.AssemblyInfo.cs
+C:\Users\nikhi\cshap_uebungen\c-sharp-tpl-3-nikhil-schmelzle\obj\Debug\net8.0-windows\c-sharp-tpl-3-nikhil-schmelzle.csproj.CoreCompileInputs.cache
+C:\Users\nikhi\cshap_uebungen\c-sharp-tpl-3-nikhil-schmelzle\bin\Debug\net8.0-windows\c-sharp-tpl-3-nikhil-schmelzle.exe
+C:\Users\nikhi\cshap_uebungen\c-sharp-tpl-3-nikhil-schmelzle\bin\Debug\net8.0-windows\c-sharp-tpl-3-nikhil-schmelzle.deps.json
+C:\Users\nikhi\cshap_uebungen\c-sharp-tpl-3-nikhil-schmelzle\bin\Debug\net8.0-windows\c-sharp-tpl-3-nikhil-schmelzle.runtimeconfig.json
+C:\Users\nikhi\cshap_uebungen\c-sharp-tpl-3-nikhil-schmelzle\bin\Debug\net8.0-windows\c-sharp-tpl-3-nikhil-schmelzle.dll
+C:\Users\nikhi\cshap_uebungen\c-sharp-tpl-3-nikhil-schmelzle\bin\Debug\net8.0-windows\c-sharp-tpl-3-nikhil-schmelzle.pdb
+C:\Users\nikhi\cshap_uebungen\c-sharp-tpl-3-nikhil-schmelzle\obj\Debug\net8.0-windows\c-sharp-tpl-3-nikhil-schmelzle.dll
+C:\Users\nikhi\cshap_uebungen\c-sharp-tpl-3-nikhil-schmelzle\obj\Debug\net8.0-windows\refint\c-sharp-tpl-3-nikhil-schmelzle.dll
+C:\Users\nikhi\cshap_uebungen\c-sharp-tpl-3-nikhil-schmelzle\obj\Debug\net8.0-windows\c-sharp-tpl-3-nikhil-schmelzle.pdb
+C:\Users\nikhi\cshap_uebungen\c-sharp-tpl-3-nikhil-schmelzle\obj\Debug\net8.0-windows\c-sharp-tpl-3-nikhil-schmelzle.genruntimeconfig.cache
+C:\Users\nikhi\cshap_uebungen\c-sharp-tpl-3-nikhil-schmelzle\obj\Debug\net8.0-windows\ref\c-sharp-tpl-3-nikhil-schmelzle.dll
